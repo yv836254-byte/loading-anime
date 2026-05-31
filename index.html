@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                background: linear-gradient(-45deg, #0f0c20, #1e3c72, #7f00ff, #ff007f, #00f2fe);
+                background-size: 500% 500%;
+                animation: geminibg 12s ease infinite;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+                height: 100vh;
+                overflow: hidden;
+            }
+            .container {
+                width: 100vw;
+                height: 100vh;
+                border: 5px solid grey;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+            h4 {
+                color: #ffffff;
+                font-weight: 500;
+                font-size: x-large;
+                letter-spacing: 1px;
+                margin-bottom: 20px;
+                text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+                
+               }
+            .circle {
+                margin: 7px auto;
+                width: 40px;
+                height: 40px; 
+                border-radius: 50%;
+                border: 5px solid transparent;
+                border-top-color: #4285f4;
+                border-right-color: #EA4335;
+                border-bottom-color: #FBBC05;
+                border-left-color: #34A853;
+                animation: spin 2s linear infinite;
+            }
+            @keyframes geminibg {
+                0% {
+                    background-position: 0% 50%;
+                }
+                50% {
+                    background-position: 100% 50%;
+                }
+                100% {
+                    background-position: 0% 50%;
+                }
+            }
+            @keyframes spin {
+                100%{
+                    transform: rotate(360deg);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h4>Loading animation</h4>
+                <div class="circle"></div>
+            </div>
+        </div>
+    </body>
+</html>
